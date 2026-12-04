@@ -1,0 +1,66 @@
+/* Lieselotte · Loeselitte banner — © 2026 Lieselotte Hsiang-Mei Hsu, CC BY-NC-SA 4.0 */
+:root {
+  --paper: #eef2ec;
+  --paper-2: #f6f8f3;
+  --ink: #1f2c2c;
+  --ink-soft: #3c4a48;
+  --ink-mute: #66756f;
+  --jade: #3f6a5a;
+  --jade-dk: #2f5446;
+  --azurite: #3d6b93;
+  --malachite: #4f927a;
+  --cinnabar: #a8423a;
+  --line: rgba(31, 44, 44, .14);
+  --shadow: 0 10px 28px -16px rgba(31, 44, 44, .45);
+  --font-body: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-cjk: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
+  --ease: cubic-bezier(.22, .7, .2, 1);
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink-soft);
+  font: 400 1.0625rem/1.7 var(--font-body);
+}
+main { max-width: 1160px; margin: 0 auto; padding: 28px 16px 32px; }
+/* Chinese in the switch: one traditional-Chinese font, on the same baseline. */
+[lang^="zh"] { font-family: var(--font-cjk); }
+button [lang^="zh"] { line-height: 1; vertical-align: baseline; }
+a { color: var(--jade); text-underline-offset: 3px; }
+a:hover { color: var(--jade-dk); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--cinnabar); outline-offset: 2px; }
+
+/* ---------- banner ---------- */
+.banner-link { display: block; border-radius: 14px; box-shadow: var(--shadow); line-height: 0; }
+.banner-link img { width: 100%; height: auto; border-radius: 14px; transition: opacity .35s var(--ease); }
+.banner-link img.fading { opacity: 0; }
+.toolbar {
+  display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center;
+  margin: 14px 2px 0;
+}
+.switch {
+  display: inline-flex; padding: 3px; gap: 2px;
+  border: 1px solid var(--line); border-radius: 999px; background: var(--paper-2);
+}
+.switch button {
+  border: 0; background: transparent; cursor: pointer;
+  padding: 6px 14px; border-radius: 999px; font-size: .9rem; color: var(--ink-mute);
+  display: inline-flex; align-items: center; gap: 6px;
+  transition: background .2s, color .2s;
+}
+.switch button[aria-checked="true"] { background: var(--ink); color: var(--paper-2); }
+.switch button:not([aria-checked="true"]):hover { color: var(--ink); background: rgba(31,44,44,.06); }
+.swatch { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+.swatch-qinglu { background: linear-gradient(135deg, var(--azurite) 50%, var(--malachite) 50%); }
+.swatch-ink { background: linear-gradient(135deg, #1e1e1c 50%, #c9c8c2 50%); }
+.lang button { font-weight: 600; letter-spacing: .04em; padding: 6px 12px; }
+
+footer { max-width: 1160px; margin: 0 auto; padding: 20px 16px 40px; font-size: .8rem; color: var(--ink-mute); border-top: 1px solid var(--line); }
+footer p { margin: 0; }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

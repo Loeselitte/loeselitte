@@ -1,0 +1,32 @@
+The Loeselitte Banner
+GitHub profile of Sinologise with Lieselotte
+(https://loeselitte.github.io/)
+Copyright (c) 2026 Lieselotte Hsiang-Mei Hsu
+SPDX-License-Identifier: CC-BY-NC-SA-4.0
+
+The content of this repository (the README; the animated banners in
+docs/assets/; the page in docs/ with its colour switch, language picker,
+texts, translations and design; and the generator assets/src/build_banner.py)
+is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike
+4.0 International License (CC BY-NC-SA 4.0).
+
+You are free to share and adapt this material, provided that you:
+  - give appropriate credit, link to the licence and indicate if changes were made;
+  - do not use the material for commercial purposes;
+  - distribute your contributions under the same licence.
+
+Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+Summary:         https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Credits
+  The typing behaviour of the banner (typing, moving the caret back to edit,
+  deleting, looping, the whole banner being clickable) is inspired by the
+  profile banner of Raymond Li (https://github.com/Raymo111/Raymo111). No code,
+  image or style from that project is used here.
+
+Third-party material is not covered by this licence and remains under its own
+terms. This includes the fonts:
+  - Playfair Display by Claus Eggers Sørensen, under the SIL Open Font
+    License 1.1, subsets of which are embedded in the SVG files. The font
+    sources and their licence are in assets/fonts/.
+  - Inter and Noto Serif TC as loaded from Google Fonts by the page.

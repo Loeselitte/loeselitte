@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lieselotte · Loeselitte</title>
+<meta name="description" content="Animated typing banner of Sinologise with Lieselotte, in blue-green or ink wash, in English, French and German.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Serif+TC:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<main>
+
+  <!-- Banner, with a switch between the blue-green and the ink-wash landscape
+       and a language picker -->
+  <section class="banner" aria-labelledby="banner-label">
+    <h1 id="banner-label" class="sr-only">Lieselotte · Loeselitte</h1>
+    <a class="banner-link" href="https://loeselitte.github.io/" data-i18n-title="bannerTitle">
+      <img id="banner-img" src="assets/banner.svg" width="1200" height="320"
+           alt="Moi, c’est Lieselotte, sinologue de formation. Moi, c’est Loeselitte, sinologue numérique par amour. Retrouvez-moi sur loeselitte.github.io/">
+    </a>
+    <div class="toolbar">
+      <div class="switch" role="radiogroup" data-i18n-aria="styleLabel">
+        <button type="button" role="radio" data-style="qinglu" aria-checked="true">
+          <span class="swatch swatch-qinglu" aria-hidden="true"></span><span lang="zh-Hant">青綠</span> <span data-i18n="styleQinglu">Bleu-vert</span>
+        </button>
+        <button type="button" role="radio" data-style="ink" aria-checked="false">
+          <span class="swatch swatch-ink" aria-hidden="true"></span><span lang="zh-Hant">水墨</span> <span data-i18n="styleInk">Lavis d’encre</span>
+        </button>
+      </div>
+      <div class="switch lang" role="radiogroup" data-i18n-aria="langLabel">
+        <button type="button" role="radio" data-lang="en" aria-checked="false" lang="en">EN</button>
+        <button type="button" role="radio" data-lang="fr" aria-checked="true" lang="fr">FR</button>
+        <button type="button" role="radio" data-lang="de" aria-checked="false" lang="de">DE</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer>
+  <p><span data-i18n="footer">Bannière</span> © 2026 Lieselotte Hsiang-Mei Hsu ·
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a> ·
+    <span data-i18n="credit">bannière animée inspirée de</span> <a href="https://github.com/Raymo111/Raymo111" target="_blank" rel="noopener noreferrer">Raymond Li</a> ·
+    <a href="https://github.com/loeselitte/loeselitte" data-i18n="sourceLink">code source</a></p>
+</footer>
+<script src="app.js?v=1"></script>
+</body>
+</html>
